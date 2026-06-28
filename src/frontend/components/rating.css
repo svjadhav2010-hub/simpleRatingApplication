@@ -1,0 +1,28 @@
+.A
+{
+    display: flex;
+    gap: 15px;
+    justify-content: center;
+}
+
+.B
+{
+    text-align: center;
+    color: green;
+}
+
+span
+{
+    font-size: 60px;
+    cursor: pointer;
+}
+
+.applycolor
+{
+    color: gold;
+}
+
+.uncolor
+{
+    color: black;
+}
